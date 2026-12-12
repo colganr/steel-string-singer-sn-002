@@ -1,3 +1,11 @@
+> [!TIP]
+> **The Tone Geek Ecosystem — Play Steel String #002 in Slow Burn Trio & Simulate Live**
+> Don't want to wait for chassis fabrication to hear Steel String Singer #002? Play the Pure-Rust `Steel String #002` model inside **Slow Burn Trio** (`$49` perpetual / `$0` 7-day offline trial), watch the demo, or probe the circuit in our interactive SPICE Lab.
+>
+> [🎸 Play Slow Burn Trio (`/shop`)](https://www.thetonegeek.com/shop?utm_source=github&utm_medium=readme&utm_campaign=steel-string-singer-sn-002) · [🎛️ SSS #002 SPICE Lab](https://www.thetonegeek.com/sss-002?utm_source=github&utm_medium=readme&utm_campaign=steel-string-singer-sn-002) · [🎬 Watch SSS #002 Demo](https://youtu.be/swD86oKpZUA) · [🧪 All SPICE Labs](https://www.thetonegeek.com/labs?utm_source=github&utm_medium=readme&utm_campaign=steel-string-singer-sn-002) · [📺 YouTube](https://www.youtube.com/@TheToneGeek) · [🔗 All Links](https://www.thetonegeek.com/links?utm_source=github&utm_medium=readme&utm_campaign=steel-string-singer-sn-002)
+
+---
+
 # steel-string-singer-sn-002
 This project is intended for hobbyists. Amp builders for profit may use the information here, but I'd encourage a reasonable donation for my efforts as it is a win-win-win for the customer, your business, and myself for giving you the tools for the sale. If you find this information useful, please consider adding to my virtual tip jar here: [https://www.paypal.me/thetonegeek](https://www.paypal.me/thetonegeek)
 
@@ -70,3 +78,21 @@ Always double check mine, and your work. I am not responsible for any loses as I
 [https://www.thetonegeek.com/](https://www.thetonegeek.com/)
 
 I also am creating a YouTube series for my build for reference [TheToneGeek YouTube SSS #002 Playlist](https://www.youtube.com/playlist?list=PL7cXUZ8g7NhQ-m8TfABf82qVsaGDDUorQ)
+
+---
+
+> [!WARNING]
+> ⚠️ High-Voltage Safety Notice: Tube amplifiers operate at lethal DC voltages (400V–500V+). Open-source schematics, layouts, and PCBs are provided strictly for educational/reference use by experienced builders at your own risk — zero remote HV troubleshooting.
+
+## Explore The Tone Geek Ecosystem
+
+- **[Slow Burn Trio](https://www.thetonegeek.com/shop?utm_source=github&utm_medium=readme&utm_campaign=steel-string-singer-sn-002)** (`$49` perpetual / `$0` 7-day offline trial) — Pure-Rust 3-amp suite (`'64 Austin`, `Steel String #002`, `Trio Custom`) + full pedalboard (TS10, Klon, Bluesbreaker, Katana, Q-Tron+, Gravity Tank trem/reverb, BBD delay) + NAM A2 & IR export.
+- **[Tunxis Drive](https://www.thetonegeek.com/shop?utm_source=github&utm_medium=readme&utm_campaign=steel-string-singer-sn-002)** (`$29` perpetual / `$0` 7-day offline trial) — Boutique dual-channel Clean/Lead tube amp Pure-Rust suite + NAM A2 & IR export.
+- **[Interactive Browser SPICE Labs](https://www.thetonegeek.com/labs?utm_source=github&utm_medium=readme&utm_campaign=steel-string-singer-sn-002)** — Free browser-based circuit labs: [UltraPhonix Bandmaster](https://www.thetonegeek.com/ultraphonix-bandmaster?utm_source=github&utm_medium=readme&utm_campaign=steel-string-singer-sn-002) · [Box-a-Later](https://www.thetonegeek.com/box-a-later?utm_source=github&utm_medium=readme&utm_campaign=steel-string-singer-sn-002) · [Dumbleland #011](https://www.thetonegeek.com/dumbleland-011?utm_source=github&utm_medium=readme&utm_campaign=steel-string-singer-sn-002) · [Steel String Singer #002](https://www.thetonegeek.com/sss-002?utm_source=github&utm_medium=readme&utm_campaign=steel-string-singer-sn-002).
+- **[YouTube @TheToneGeek](https://www.youtube.com/@TheToneGeek)** · **[All Links Hub](https://www.thetonegeek.com/links?utm_source=github&utm_medium=readme&utm_campaign=steel-string-singer-sn-002)**
+
+### Virtual Tip Jar
+
+All schematics, CAD drawings, and build files here are shared free for the DIY community. If this repo helped your build, tips are always appreciated:
+- **PayPal:** https://www.paypal.me/thetonegeek
+- **Bitcoin:** `3JLMHvBycbZMkzVJFznqBbhSfdGrPpVVkr`
